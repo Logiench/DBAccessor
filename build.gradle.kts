@@ -26,8 +26,9 @@ tasks.test {
 
 publishing {
     publications {
+
         create<MavenPublication>("DBA") {
-            artifactId = "DBAccessor"
+            artifactId = "dbaccessor"
 
             from(components["java"])
         }
@@ -35,9 +36,13 @@ publishing {
 
     repositories {
         maven {
-            name = "GitHubPages"
+            name = "GitHubPackages"
+            url = uri("https://maven.pkg.github.com/Logiench/DBAccessor")
 
-            url = uri(layout.projectDirectory.dir("docs"))
+            credentials {
+                username = System.getenv("GITHUB_USERNAME")
+                password = System.getenv("GITHUB_TOKEN")
+            }
         }
     }
 }
