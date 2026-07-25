@@ -1,4 +1,4 @@
-package net.logiench.logienchProxy.database.column
+package net.logiench.dbaccessor.column
 
 fun <T : Any> ColumnDef<T>.primaryKey() =
     copy(primaryKey = true)

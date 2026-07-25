@@ -1,6 +1,6 @@
-package net.logiench.logienchProxy.database.builder
+package net.logiench.dbaccessor.builder
 
-import net.logiench.logienchProxy.database.condition.Condition
+import net.logiench.dbaccessor.condition.Condition
 import net.logiench.logienchlib.api.database.LDatabase
 
 class DeleteBuilder(

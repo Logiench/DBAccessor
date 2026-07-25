@@ -1,9 +1,10 @@
-package net.logiench.logienchProxy.database.builder
+package net.logiench.dbaccessor.builder
 
-import net.logiench.logienchProxy.database.column.ColumnDef
-import net.logiench.logienchProxy.database.condition.Condition
-import net.logiench.logienchProxy.database.query.get
+import net.logiench.dbaccessor.column.ColumnDef
+import net.logiench.dbaccessor.condition.Condition
+import net.logiench.dbaccessor.builder.query.get
 import net.logiench.logienchlib.api.database.LDatabase
+import java.sql.ResultSet
 
 class SelectBuilder(
     private val db: LDatabase,
@@ -38,7 +39,7 @@ class SelectBuilder(
         }
     }
 
-    fun <T> list(mapper: (java.sql.ResultSet) -> T): List<T> {
+    fun <T> list(mapper: (ResultSet) -> T): List<T> {
         return db.queryList(
             sql(),
             mapper,

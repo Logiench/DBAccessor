@@ -1,6 +1,6 @@
-package net.logiench.logienchProxy.database.builder
+package net.logiench.dbaccessor.builder
 
-import net.logiench.logienchProxy.database.column.ColumnDef
+import net.logiench.dbaccessor.column.ColumnDef
 import net.logiench.logienchlib.api.database.LDatabase
 
 class InsertBuilder(

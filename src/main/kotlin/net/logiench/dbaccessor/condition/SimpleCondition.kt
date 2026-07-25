@@ -1,4 +1,4 @@
-package net.logiench.logienchProxy.database.condition
+package net.logiench.dbaccessor.condition
 
 data class SimpleCondition(
     private val sql: String,

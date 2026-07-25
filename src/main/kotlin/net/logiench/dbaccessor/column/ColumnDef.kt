@@ -1,4 +1,4 @@
-package net.logiench.logienchProxy.database.column
+package net.logiench.dbaccessor.column
 
 import java.sql.ResultSet
 import kotlin.reflect.KClass

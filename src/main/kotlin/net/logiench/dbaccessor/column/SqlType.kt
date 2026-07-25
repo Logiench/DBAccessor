@@ -1,4 +1,4 @@
-package net.logiench.logienchProxy.database.column
+package net.logiench.dbaccessor.column
 
 enum class SqlType(val sql: String) {
     UUID("UUID"),

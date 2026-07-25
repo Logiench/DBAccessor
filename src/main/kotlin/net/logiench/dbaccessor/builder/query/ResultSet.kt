@@ -1,6 +1,6 @@
-package net.logiench.logienchProxy.database.query
+package net.logiench.dbaccessor.builder.query
 
-import net.logiench.logienchProxy.database.column.ColumnDef
+import net.logiench.dbaccessor.column.ColumnDef
 import java.sql.ResultSet
 
 fun <T : Any> ResultSet.get(column: ColumnDef<T>): T? {

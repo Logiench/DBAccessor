@@ -1,6 +1,6 @@
-package net.logiench.logienchProxy.database.condition
+package net.logiench.dbaccessor.condition
 
-import net.logiench.logienchProxy.database.column.ColumnDef
+import net.logiench.dbaccessor.column.ColumnDef
 
 infix fun <T : Any> ColumnDef<T>.eq(value: T) =
     SimpleCondition("$name = ?", listOf(value))

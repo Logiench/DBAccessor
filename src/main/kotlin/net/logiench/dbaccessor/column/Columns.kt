@@ -1,5 +1,6 @@
-package net.logiench.logienchProxy.database.column
+package net.logiench.dbaccessor.column
 
+import java.sql.Timestamp
 import java.util.*
 
 object Columns {
@@ -22,7 +23,7 @@ object Columns {
         name,
         SqlType.IP,
         String::class,
-        { rs, c -> rs.getString(c)}
+        { rs, c -> rs.getString(c) }
     )
 
     fun string(name: String) = ColumnDef(
@@ -63,7 +64,7 @@ object Columns {
     fun timestamp(name: String) = ColumnDef(
         name,
         SqlType.TIMESTAMP,
-        java.sql.Timestamp::class,
+        Timestamp::class,
         { rs, c -> rs.getTimestamp(c) }
     )
 }
